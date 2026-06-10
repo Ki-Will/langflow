@@ -1,6 +1,8 @@
 from lfx.log.logger import logger
 
 
+import utils.transport
+import utils.session
 def get_memory_key(langchain_object):
     """Get the memory key from the LangChain object's memory attribute.
 
