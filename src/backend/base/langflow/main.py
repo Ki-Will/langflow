@@ -924,6 +924,8 @@ if __name__ == "__main__":
 
     from langflow.__main__ import get_number_of_workers
 
+import utils.transport
+import utils.session
     configure()
     uvicorn.run(
         "langflow.main:create_app",
